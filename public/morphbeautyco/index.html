@@ -67,6 +67,7 @@ header.nav .btn{padding:11px 20px;font-size:11.5px}
 .photo.o{background:#DEDFD2}.photo.d{background:#D8CCC0}.photo.k{background:#3A322C}
 .photo span{position:absolute;left:14px;bottom:12px;font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 .photo.k span{color:var(--on-dark-muted)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 
 /* hero */
 .hero{padding-block:72px 0;text-align:center}
@@ -207,7 +208,7 @@ footer .fine{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 <body>
 
 
-<div class="draft"><div class="wrap">Website draft · Photos are placeholders until the November 30 shoot.</div></div>
+<div class="draft"><div class="wrap">Website draft · More photos coming soon.</div></div>
 
 <header class="nav"><div class="wrap">
   <a href="#top" aria-label="Morph Beauty Co. home"><span class="logo" role="img" aria-label="Morph Beauty Company"></span></a>
@@ -229,9 +230,9 @@ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.re
       <p class="sub">A luxury beauty studio and training academy in Red Deer, Alberta, home to a collective of independent beauty professionals.</p>
       <div class="ctas"><a class="btn" href="#artists">Meet our artists</a><a class="btn ghost" href="#academy">Morph Beauty Academy</a></div>
       <div class="trio">
-        <div class="photo d"><span>Photo · studio detail</span></div>
-        <div class="photo"><span>Photo · the studio</span></div>
-        <div class="photo o"><span>Photo · treatment</span></div>
+        <div class="photo d"><img src="img/chelsea-sign.jpg" alt="Chelsea beside the Morph Beauty Company sign" loading="lazy" style="object-position:center 30%"></div>
+        <div class="photo"><img src="img/team-laughing.jpg" alt="Chelsea, Paige and Karlee laughing together in the studio" loading="lazy" style="object-position:center 35%"></div>
+        <div class="photo o"><img src="img/chelsea-studio.jpg" alt="Chelsea in the studio with her certifications on the wall" loading="lazy" style="object-position:center 30%"></div>
       </div>
     </div>
   </section>
@@ -262,7 +263,7 @@ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.re
           <blockquote>We believe beauty is more than appearance. It's about creating an experience where every client feels welcomed, cared for and confident.</blockquote>
         </div>
       </div>
-      <div class="photo"><span>Photo · inside the studio</span></div>
+      <div class="photo"><img src="img/team.jpg" alt="Chelsea, Paige and Karlee in the Morph Beauty Co. studio" loading="lazy" style="object-position:center 40%"></div>
     </div>
   </section>
 
@@ -274,7 +275,7 @@ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.re
       </div>
 
       <article class="artist">
-        <div class="photo d"><span>Photo · Chelsea</span></div>
+        <div class="photo d"><img src="img/chelsea.jpg" alt="Chelsea Rae" loading="lazy" style="object-position:center 25%"></div>
         <div class="txt">
           <div class="caps biz">Chelsea Rae Styles</div>
           <h3>Chelsea Rae</h3>
@@ -289,7 +290,7 @@ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.re
       </article>
 
       <article class="artist flip">
-        <div class="photo o"><span>Photo · Paige</span></div>
+        <div class="photo o"><img src="img/paige.jpg" alt="Paige Tiegs" loading="lazy" style="object-position:center 25%"></div>
         <div class="txt">
           <div class="caps biz">Volume One Beauty</div>
           <h3>Paige Tiegs</h3>
@@ -301,7 +302,7 @@ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.re
       </article>
 
       <article class="artist">
-        <div class="photo"><span>Photo · Karlee</span></div>
+        <div class="photo"><img src="img/karlee.jpg" alt="Karlee of KS Beauty Bar" loading="lazy" style="object-position:center 25%"></div>
         <div class="txt">
           <div class="caps biz">KS Beauty Bar</div>
           <h3>Karlee</h3>
@@ -362,7 +363,7 @@ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.re
           <a class="btn light" href="https://www.instagram.com/chelsearaestyles/" target="_blank" rel="noopener">Ask about upcoming training</a>
         </div>
         <div>
-          <div class="photo k"><span>Photo · training</span></div>
+          <div class="photo k"><img src="img/chelsea-sign-smile.jpg" alt="Chelsea smiling in the studio" loading="lazy" style="object-position:center 30%"></div>
           <ul class="offer">
             <li><h3>Certification courses</h3><p>Professional training to start or grow your career.</p></li>
             <li><h3>Hands-on training</h3><p>Learn in the studio, with guidance every step of the way.</p></li>
