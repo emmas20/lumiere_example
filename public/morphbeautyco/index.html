@@ -9,7 +9,7 @@
 <style>html.cms-wait main,html.cms-wait footer{opacity:0}main,footer{transition:opacity .25s}</style>
 <link rel="canonical" href="https://morphbeautyco.com/">
 <link rel="icon" type="image/png" href="img/icon.png">
-<meta name="theme-color" content="#F6F2EC">
+<meta name="theme-color" content="#F5F0E6">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Morph Beauty Co.">
 <meta property="og:title" content="Morph Beauty Co. · Red Deer beauty studio and academy">
@@ -23,8 +23,10 @@
 /* Layout: editorial studio site in Chelsea's palette. Cream page, one walnut band (the studio story), one soft-black band (the academy).
    The logo's open-bottom frame is the recurring device: labels sit in the gap of a thin rectangle, like "COMPANY" does. Single committed light look. */
 :root{
-  --cream:#F6F2EC; --paper:#FBF9F5; --walnut:#513D32; --olive:#72785B; --ink:#242321;
-  --muted:#6B625B; --line:#DDD3C7; --olive-soft:#E8E8DE; --walnut-soft:#EDE4DB; --on-dark:#F6F2EC; --on-dark-muted:#C9BDB1;
+  /* Chelsea's brand palette */
+  --cream:#F5F0E6; --paper:#FAF7F1; --walnut:#513B2E; --olive:#626746; --ink:#1B1A18; --stone:#C3B6A3;
+  --olive-deep:#4F5439; --stone-soft:#E8E0D3; --muted:#655B52; --line:#D9CFC1; --olive-soft:#E4E5D8; --walnut-soft:#EBE2D7;
+  --on-dark:#F5F0E6; --on-dark-muted:#CFC4B5;
   --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
   --sans:"Jost","Futura","Avenir Next","Helvetica Neue",Arial,sans-serif;
   color-scheme:light;
@@ -54,7 +56,7 @@ a{color:inherit}
 /* draft notice */
 
 /* nav */
-header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(246,242,236,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:rgba(245,240,230,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header.nav .wrap{display:flex;align-items:center;gap:36px;padding-block:14px}
 header.nav .logo{width:132px;color:var(--ink);flex:none}
 header.nav nav{display:flex;gap:30px;margin-left:auto}
@@ -223,6 +225,39 @@ footer .fine{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 .tlink.on-dark:hover{color:var(--on-dark-muted)}
 footer a.quiet{text-decoration:none;color:var(--on-dark-muted)}
 footer a.quiet:hover{color:var(--cream)}
+
+/* More of the brand colours: olive menu band, natural stone sections, stone photo frames */
+.areas{background:var(--stone-soft)}
+.frame{background:transparent}
+.hero .tag{color:var(--walnut)}
+.hero .trio .photo{box-shadow:0 0 0 1px rgba(27,26,24,.04)}
+.story h2 em{color:var(--stone)}
+.artist .photo{box-shadow:18px 18px 0 var(--stone-soft)}
+.artist.flip .photo{box-shadow:-18px 18px 0 var(--olive-soft)}
+@media (max-width:900px){.artist .photo,.artist.flip .photo{box-shadow:12px 12px 0 var(--stone-soft)}}
+.artist .biz{color:var(--olive)}
+.svc li{display:flex;gap:12px;align-items:baseline}
+.svc li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--olive);transform:translateY(-2px)}
+.menu{background:var(--olive);color:var(--on-dark);border:0}
+.menu .caps,.menu .mcol .caps{color:var(--stone)}
+.menu .top p{color:#E4E1D2}
+.menu .mcol{border-top-color:rgba(245,240,230,.7)}
+.menu .mcol li{border-bottom-color:rgba(245,240,230,.2);color:#F1EDE2}
+.menu .tlink{color:var(--cream)}
+.menu .tlink:hover{color:var(--stone)}
+.reviews{background:var(--stone-soft);padding-block:110px}
+.rv figure{background:var(--paper);border-color:transparent;border-top:3px solid var(--olive)}
+.rv .stars{color:var(--olive)}
+.reviews .tlink:hover{color:var(--walnut)}
+.academy h2 em{color:var(--stone)}
+.academy .quote .stars{color:var(--stone)}
+.soon{color:var(--stone);border-color:var(--stone)}
+.academy .photo{box-shadow:16px 16px 0 var(--olive)}
+.hours{background:var(--olive-soft);border-color:transparent;border-left:3px solid var(--olive)}
+.visit .addr{color:var(--walnut)}
+header.nav .btn{background:var(--olive);border-color:var(--olive)}
+header.nav .btn:hover{background:transparent;color:var(--olive)}
+.cms-editing .menu .cms-edit{outline-color:rgba(245,240,230,.6)}
 </style>
 </head>
 <body>
@@ -337,7 +372,7 @@ n.addEventListener('click',function(e){if(e.target.tagName==='A'){n.classList.re
 
   <section class="menu" id="menu">
     <div class="wrap">
-      <div class="top"><div><div class="caps" style="color:var(--olive)">Services</div><h2 style="margin-top:20px">Menu</h2></div>
+      <div class="top"><div><div class="caps">Services</div><h2 style="margin-top:20px">Menu</h2></div>
         <p data-k="menu.text">Every service offered at Morph Beauty Co. Each artist sets their own prices and schedule, so tap through to see their current prices and open times.</p></div>
       <div class="mgrid">
         <div class="mcol" data-hide="menu1.hidden" data-label="Chelsea's menu"><div class="caps" data-k="menu1.label">Chelsea Rae Styles</div><h3 data-k="menu1.title">Lashes, skin and tanning</h3>
