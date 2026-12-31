@@ -574,7 +574,7 @@ footer .fine{display:flex;flex-wrap:wrap;justify-content:space-between;align-ite
     var n=this.n,small=innerWidth<960&&n.getAttribute('data-by')==='word',txt=n.textContent.trim().replace(/\s+/g,' ');
     if(!txt)return;
     var parts=small?txt.split(' '):[txt],s=d.createElement('span');
-    s.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font:280 100px Archivo;letter-spacing:-.025em;left:0;top:0';d.body.appendChild(s);
+    s.style.cssText='position:absolute;visibility:hidden;white-space:nowrap;font:280 100px Archivo,"Helvetica Neue",Arial,sans-serif;letter-spacing:-.025em;left:0;top:0';d.body.appendChild(s);
     this.t=W.map(function(w){s.style.fontStretch=w+'%';return Math.max.apply(null,parts.map(function(x){s.textContent=x;return s.offsetWidth}))});
     s.remove();
     this.w=n.clientWidth*.99;this.max=innerHeight*(n===hero.querySelector('h1')?.5:.44);
