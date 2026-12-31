@@ -159,6 +159,9 @@ a{color:inherit}
 .offer h3{font-size:clamp(32px,2.800vw,40px)}
 .offer p{margin-top:8px}
 .soon{display:inline-block;font:500 15px/1 var(--sans);color:var(--stone);vertical-align:middle;margin-left:4px}
+.academy .beyond{margin-top:56px}
+.academy .beyond h3{font:400 clamp(36px,4.200vw,60px)/1.08 var(--serif);letter-spacing:-.015em}
+.academy .beyond .body{margin-top:22px}
 .academy .quote{margin-top:22px}
 .academy .stars{color:var(--stone)}
 .academy .quote blockquote{font:italic 400 clamp(23px,2.200vw,32px)/1.36 var(--serif);margin-top:16px}
@@ -287,16 +290,18 @@ footer nav a,.fine a{display:inline-flex;align-items:center;min-height:44px;min-
   .more{margin:80px 0 0;padding:0;gap:48px;overflow:visible}
   .more figure{flex:1 1 0;padding-bottom:0}
 
-  .academy .wrap{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:auto 1fr;column-gap:32px}
+  .academy .wrap{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:auto auto 1fr;column-gap:32px}
   .academy .title{grid-column:1/13;grid-row:1;display:grid;grid-template-columns:subgrid}
   .academy h2{grid-column:1/13;position:relative;z-index:1}
   .academy h2 em{display:block;padding-left:1.100em}
   .academy .body{grid-column:1/7;margin-top:64px}
   .academy .by{grid-column:1/7}
-  .academy .photo{grid-column:8/13;grid-row:1/3;margin:clamp(200px,24vw,370px) 0 0;aspect-ratio:auto;min-height:620px}
-  .offer{grid-column:1/7;grid-row:2;margin-top:56px;align-self:end}
+  .academy .photo{grid-column:8/13;grid-row:1/4;margin:clamp(200px,24vw,370px) 0 0;aspect-ratio:auto;min-height:620px}
+  .offer{grid-column:1/7;grid-row:3;margin-top:56px;align-self:end}
   .offer li{padding:20px 0 24px}
   .offer li:last-child{padding-bottom:0}
+  .academy .beyond{grid-column:1/7;grid-row:2;margin-top:72px}
+  .academy .beyond .body{margin-top:26px}
   .academy .quote{grid-column:1/8;margin-top:88px}
   .apply{grid-column:9/13;margin-top:88px;align-self:center}
   .frame{padding-block:60px 62px}
@@ -467,9 +472,14 @@ footer nav a,.fine a{display:inline-flex;align-items:center;min-height:44px;min-
             <p>Professional beauty training, taught by Chelsea Rae Styles.</p></div>
         <p class="by"><b data-k="academy.educator">Chelsea Rae</b><span data-k="academy.educatorRole">Founder and lead educator</span></p></div>
       <div class="photo rv"><img data-k="academy.photo" data-t="img" src="img/chelsea-sign-smile.jpg" srcset="img/chelsea-sign-smile-480.webp 480w, img/chelsea-sign-smile-800.webp 800w, img/chelsea-sign-smile-full.webp 1084w" sizes="(max-width:900px) 100vw, 480px" width="1084" height="1600" alt="Chelsea smiling in the studio" loading="lazy" decoding="async" style="object-position:center 25%"></div>
+      <div class="beyond rv"><h3 data-k="academy.more.title">More Than a Certification</h3><div class="body" data-k="academy.more.text" data-t="paras"><p>Learning a beauty service is one thing. Knowing how to turn that skill into a successful business is another.</p>
+            <p>At Morph Beauty Academy, we offer customized spray tan, lash lift and tint, and lash extension training, along with advanced mentorship for established artists.</p>
+            <p>Every training incorporates business, finance and marketing fundamentals, equipping you with the skills, knowledge and confidence to build a business you’re proud of.</p></div></div>
       <ul class="offer rv">
-        <li><h3 data-k="academy.offer1.title">Certification courses</h3><p data-k="academy.offer1.text">Professional training to start or grow your career.</p></li>
-        <li><h3 data-k="academy.offer2.title">Hands-on training</h3><p data-k="academy.offer2.text">Learn in the studio, with guidance every step of the way.</p></li>
+        <li><h3 data-k="academy.offer1.title">Spray tan training</h3><p data-k="academy.offer1.text">Customized, in-person training.</p></li>
+        <li><h3 data-k="academy.offer2.title">Lash lift and tint training</h3><p data-k="academy.offer2.text">Customized, in-person training.</p></li>
+        <li><h3 data-k="academy.offer4.title">Lash extension training</h3><p data-k="academy.offer4.text">Customized, in-person training.</p></li>
+        <li><h3 data-k="academy.offer5.title">Advanced mentorship</h3><p data-k="academy.offer5.text">For established artists.</p></li>
         <li><h3><span data-k="academy.offer3.title">Online courses</span> <span class="soon" data-k="academy.offer3.badge">Coming soon</span></h3><p data-k="academy.offer3.text">Study at your own pace and earn your certificate online.</p></li>
       </ul>
       <figure class="quote" data-hide="academy.reviewHidden" data-label="Academy review"><div class="stars" role="img" aria-label="5 out of 5 stars"></div><blockquote data-k="academy.review">I just completed my spray tan course with Chelsea and left feeling confident in my technique and understanding of the products. She made the whole experience comfortable and informative, and I left with everything I needed to start right away. I'm so grateful for the hands on training and I highly recommend her.</blockquote><figcaption data-k="academy.reviewBy">Shianne H. · Spray tan course · Google review</figcaption></figure>
