@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Morph Beauty Co. · Beauty Studio and Academy in Red Deer, AB</title>
+<meta name="description" content="Morph Beauty Co. is a luxury beauty studio and training academy in Red Deer, Alberta: lash extensions, lash lifts, facials, spray tans, teeth whitening, nails, brows and professional beauty training.">
+<!-- Demo only: keeps this copy out of Google. Remove this line (and add the canonical link) if it becomes the real site. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1B1A18">
+<link rel="icon" type="image/png" href="../morphbeautyco/img/icon.png">
+<link rel="preload" as="image" type="image/webp" imagesrcset="img/team-laughing-480.webp 480w, img/team-laughing-800.webp 800w, img/team-laughing-full.webp 1088w" imagesizes="max(100vw, 68vh)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="fonts/bodoni-moda-italic.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/jost.woff2" crossorigin>
+<link rel="preconnect" href="https://mpzxgrrutiwpajhdofqr.supabase.co" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Morph Beauty Co.","url":"https://morphbeautyco.com/","image":"https://morphbeautyco.com/img/team.jpg","telephone":"+1-403-872-2412","email":"morphbeauty@outlook.com","foundingDate":"2022","address":{"@type":"PostalAddress","streetAddress":"7819 50 Ave, Unit 203","addressLocality":"Red Deer","addressRegion":"AB","postalCode":"T4P 1M8","addressCountry":"CA"},"sameAs":["https://www.instagram.com/chelsearaestyles/"]}</script>
+<style>
+/* Editorial Grid / Magazine. Five brand colours only; softer tones are those colours at lower opacity. Mobile first. */
+@font-face{font-family:"Bodoni Moda";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-normal.woff2) format("woff2")}
+@font-face{font-family:"Bodoni Moda";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/bodoni-moda-italic.woff2) format("woff2")}
+@font-face{font-family:"Jost";font-style:normal;font-weight:300 600;font-display:swap;src:url(fonts/jost.woff2) format("woff2")}
+:root{--walnut:#513B2E;--olive:#626746;--ivory:#F5F0E6;--ink:#1B1A18;--stone:#C3B6A3;
+  --serif:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;--sans:"Jost","Futura","Avenir Next","Helvetica Neue",Arial,sans-serif;
+  --gut:max(20px,env(safe-area-inset-left,0px),env(safe-area-inset-right,0px));--pad:76px;--ease:cubic-bezier(.2,.7,.2,1);
+  --fg:var(--ink);--soft:var(--walnut);--rule:rgba(81,59,46,.28);--focus:var(--walnut);color-scheme:light}
+.dark{--fg:var(--ivory);--soft:var(--ivory);--rule:rgba(245,240,230,.28);--focus:var(--ivory);color:var(--fg)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:72px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--ink);font:400 17px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,ul,ol,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance}
+h2{font-size:clamp(42px,6.4vw,88px);line-height:1.02;letter-spacing:-.015em}
+h3{font-size:28px;line-height:1.15}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--focus);outline-offset:4px}
+.wrap{max-width:1280px;margin-inline:auto;padding-inline:var(--gut)}
+.lead{color:var(--soft);max-width:48ch}
+.logo{display:block;aspect-ratio:900/348;background:currentColor;-webkit-mask:url(../morphbeautyco/img/logo.png) center/contain no-repeat;mask:url(../morphbeautyco/img/logo.png) center/contain no-repeat}
+.photo{position:relative;overflow:hidden;background:var(--stone)}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.skip{position:absolute;left:12px;top:-80px;z-index:50;background:var(--ivory);color:var(--ink);padding:12px 18px}
+.skip:focus{top:12px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;background:var(--walnut);color:var(--ivory);border:1px solid var(--walnut);font:500 16px/1.2 var(--sans);letter-spacing:.02em;text-decoration:none;text-align:center;cursor:pointer;transition:background-color .25s,color .25s,border-color .25s,transform .15s}
+.btn:active{transform:translateY(1px)}
+.btn.light{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+.btn.line{background:transparent;color:var(--ivory);border-color:var(--ivory)}
+.tlink{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:7px;transition:text-underline-offset .25s var(--ease)}
+.stars{width:98px;height:16px;flex:none;background:currentColor;--s:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 16'%3E%3Cpath d='M8 0l2.2 5.2 5.8.5-4.400 3.700L13 15l-5-3-5 3 1.400-5.600L0 5.700l5.800-.5z'/%3E%3C/svg%3E");-webkit-mask:var(--s) 0 0/20px 16px repeat-x;mask:var(--s) 0 0/20px 16px repeat-x}
+
+/* header: clear over the hero, solid once you scroll */
+.nav{position:fixed;inset:0 0 auto;z-index:20;padding-top:env(safe-area-inset-top,0px);color:var(--ivory);--focus:var(--ivory);transition:background-color .3s,color .3s}
+.nav .wrap{display:flex;align-items:center;gap:20px;min-height:72px}
+.nav .home{display:flex;align-items:center;min-height:44px}
+.nav .logo{width:128px}
+.nav.solid{background:var(--ivory);color:var(--ink);--focus:var(--walnut);border-bottom:1px solid var(--rule)}
+.nav .btn{display:none}
+.menu-btn{margin-left:auto;min-height:44px;padding:0 0 0 20px;background:none;border:0;color:inherit;font:500 16px var(--sans);cursor:pointer}
+.nav nav a{text-decoration:none}
+@media (max-width:959px){
+  .nav nav{position:fixed;inset:calc(72px + env(safe-area-inset-top,0px)) 0 0;padding:16px var(--gut) 40px;background:var(--ivory);color:var(--ink);--focus:var(--walnut);display:flex;flex-direction:column;overflow:auto;visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .25s,transform .25s var(--ease),visibility 0s .25s}
+  .nav nav.open{visibility:visible;opacity:1;transform:none;transition-delay:0s}
+  .nav nav a{padding:14px 0;border-bottom:1px solid rgba(81,59,46,.28);font:400 34px/1.2 var(--serif)}
+}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;background:var(--ink);color:var(--ivory);--focus:var(--ivory);overflow:hidden}
+.hero .photo{position:absolute;inset:0;background:var(--ink)}
+.hero .photo img{object-position:50% 40%}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .8s}
+.hero video.on{opacity:1}
+.hero::after{content:"";position:absolute;inset:0 0 auto;height:200px;pointer-events:none;background:linear-gradient(to bottom,rgba(27,26,24,.72),rgba(27,26,24,.5) 45%,rgba(27,26,24,0))}
+/* shading is tied to the text block, so it always covers the words at any screen size */
+.hero .copy::before{content:"";position:absolute;z-index:-1;left:50%;width:100vw;transform:translateX(-50%);top:-130px;bottom:0;background:linear-gradient(to bottom,rgba(27,26,24,0),rgba(27,26,24,.7) 130px,rgba(27,26,24,.92))}
+.hero .copy{position:relative;z-index:2;width:100%;padding-block:0 calc(26px + env(safe-area-inset-bottom,0px));pointer-events:none}
+.hero .copy>*{pointer-events:auto}
+.hero h1{font-style:italic;font-size:clamp(36px,12vw,60px);line-height:.98;letter-spacing:-.02em;max-width:12ch}
+.hero .sub{margin-top:18px;max-width:44ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero .proof{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin-top:10px;text-underline-offset:6px;text-decoration-thickness:1px}
+.hero .vbtn{position:absolute;z-index:3;right:var(--gut);top:calc(76px + env(safe-area-inset-top,0px));min-height:44px;min-width:44px;padding:0 4px;background:none;border:0;color:var(--ivory);font:500 15px var(--sans);text-decoration:underline;text-underline-offset:6px;cursor:pointer}
+
+/* intro */
+.areas{padding-block:var(--pad)}
+.pair{display:grid;grid-template-columns:3fr 2fr;gap:14px;align-items:end;margin:0 0 48px calc(var(--gut)*-1)}
+.pair .a{aspect-ratio:4/5}.pair .b{aspect-ratio:3/4}
+.areas h2{font-size:clamp(36px,4.600vw,64px);line-height:1.08}
+.areas .lead{margin-top:20px}
+.index{margin-top:36px}
+.index li{border-top:1px solid var(--rule);padding:20px 0 12px}
+.index p{color:var(--soft);margin-top:4px}
+
+/* studio story */
+.story{background:var(--walnut)}
+.story>.photo{aspect-ratio:5/4}
+.story .txt{padding:52px var(--gut) 0}
+.story h2{font-size:clamp(38px,4.400vw,64px);line-height:1.08;margin-top:14px}
+.story .body{display:grid;gap:16px;margin-top:28px;max-width:56ch}
+.story blockquote{padding-block:60px var(--pad);font:italic 400 clamp(30px,4.600vw,64px)/1.16 var(--serif);text-wrap:balance}
+
+/* artists */
+.artists{padding-block:var(--pad)}
+.head{display:grid;gap:18px;margin-bottom:40px}
+.cast{display:grid;gap:68px}
+.artist .photo{aspect-ratio:4/5;margin-inline:calc(var(--gut)*-1)}
+.artist .photo img{transition:transform 1.200s var(--ease)}
+.artist .txt{position:relative;padding-top:24px}
+.artist .biz{font-weight:500;color:var(--olive)}
+.artist h3{font-size:clamp(46px,5.400vw,76px);line-height:1;margin-top:4px}
+.artist .role{font:italic 400 22px/1.3 var(--serif);color:var(--walnut);margin-top:16px}
+.artist .bio{display:grid;gap:14px;margin-top:20px;max-width:56ch}
+.svc{margin-top:22px;padding-block:16px;border-block:1px solid var(--rule);columns:2;column-gap:20px;line-height:1.35}
+.svc li{padding-block:6px;break-inside:avoid;font-weight:500;font-size:16px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:24px}
+.acts .btn{width:100%}
+
+/* menu */
+.menu{background:var(--olive);padding-block:var(--pad)}
+.mrow{border-top:1px solid var(--ivory);padding:26px 0 40px}
+.mrow:last-child{padding-bottom:0}
+.mrow h3{font-size:32px}
+.mrow .who{margin-top:4px}
+.mrow ul{margin:16px 0 24px}
+.mrow li{padding:9px 0;border-bottom:1px solid var(--rule);line-height:1.4}
+.mrow li:last-child{border-bottom:0}
+.mrow .btn{width:100%}
+
+/* reviews */
+.reviews{background:var(--stone);padding-block:var(--pad);--rule:rgba(27,26,24,.35);--soft:var(--ink);--focus:var(--ink);overflow:hidden}
+.reviews h2{font-size:clamp(36px,4.600vw,64px)}
+.reviews .top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:6px 32px}
+.lead-review{margin-top:36px}
+.lead-review blockquote{font:italic 400 clamp(25px,3.300vw,46px)/1.26 var(--serif);margin-top:18px;text-wrap:pretty}
+.reviews figcaption{font-weight:500;margin-top:18px}
+.more{display:flex;gap:28px;margin:52px calc(var(--gut)*-1) 0;padding:0 var(--gut) 6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);scrollbar-width:thin;scrollbar-color:var(--walnut) transparent}
+.more:focus-visible{outline-offset:-2px}
+.more figure{flex:0 0 82%;scroll-snap-align:start;border-top:1px solid var(--ink);padding:20px 0 22px;display:flex;flex-direction:column}
+.more blockquote{margin-top:14px}
+.more figcaption{margin-top:auto;padding-top:18px}
+
+/* academy: a programme page of its own */
+.academy{background:var(--ink);padding-block:var(--pad)}
+.academy h2{font-size:clamp(62px,11.500vw,176px);line-height:.9;letter-spacing:-.03em}
+.academy h2 em{color:var(--stone)}
+.academy .body{display:grid;gap:16px;margin-top:30px;max-width:52ch}
+.academy .by{margin-top:26px}
+.academy .by b{display:block;font:italic 400 28px/1.2 var(--serif)}
+.academy .by span{color:var(--stone)}
+.academy .photo{aspect-ratio:4/5;margin:44px calc(var(--gut)*-1) 0}
+.offer{margin-top:44px}
+.offer li{border-top:1px solid var(--stone);padding:22px 0 30px}
+.offer h3{font-size:clamp(32px,2.800vw,40px)}
+.offer p{margin-top:8px}
+.soon{display:inline-block;font:500 15px/1 var(--sans);color:var(--stone);vertical-align:middle;margin-left:4px}
+.academy .quote{margin-top:22px}
+.academy .stars{color:var(--stone)}
+.academy .quote blockquote{font:italic 400 clamp(23px,2.200vw,32px)/1.36 var(--serif);margin-top:16px}
+.academy .quote figcaption{margin-top:16px;color:var(--stone)}
+.apply{margin-top:52px}
+/* the open-bottom frame from her logo */
+.frame{position:relative;border:1px solid var(--ivory);border-bottom:0;padding:44px 20px 46px;display:grid;justify-items:center;gap:10px;text-align:center}
+.frame::before,.frame::after{content:"";position:absolute;bottom:0;width:calc(50% - 74px);height:1px;background:var(--ivory)}
+.frame::before{left:0}.frame::after{right:0}
+.frame .cap{position:absolute;bottom:-9px;left:0;right:0;padding-left:.42em;font-size:14px;line-height:1.200;letter-spacing:.42em;text-transform:uppercase}
+
+/* visit */
+.visit{padding-block:var(--pad)}
+.visit .addr{font:400 clamp(27px,2.600vw,38px)/1.28 var(--serif);color:var(--walnut);margin:24px 0}
+.visit .reach{margin-top:40px;max-width:52ch}
+.visit h3{margin-bottom:8px}
+.contact{display:grid;justify-items:start;margin-bottom:26px}
+.contact a{display:flex;align-items:center;min-height:46px;font-size:20px;overflow-wrap:anywhere;text-decoration-thickness:1px;text-underline-offset:6px}
+.steps{counter-reset:s;margin-top:48px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:52px 1fr;border-top:1px solid var(--rule);padding:20px 0}
+.steps li::before{content:counter(s);font:400 44px/1 var(--serif);color:var(--olive)}
+.steps b{display:block;font-weight:500;font-size:19px}
+.steps span{color:var(--soft)}
+
+footer{background:var(--walnut)}
+footer .wrap{padding-block:64px calc(96px + env(safe-area-inset-bottom,0px))}
+footer .logo{width:240px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:22px}
+footer .tag{font:italic 400 28px/1.2 var(--serif)}
+footer nav{display:flex;flex-wrap:wrap;gap:0 28px;margin-block:32px 20px}
+footer nav a,.fine a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;text-decoration:none}
+.fine{border-top:1px solid var(--rule);padding-top:12px;font-size:15px;gap:4px 24px}
+
+/* sticky booking bar, phones and tablets */
+.bookbar{position:fixed;inset:auto 0 0;z-index:15;display:grid;grid-template-columns:1fr 1fr 1.500fr;background:var(--ink);color:var(--ivory);--focus:var(--ivory);padding:9px var(--gut) calc(9px + env(safe-area-inset-bottom,0px));transition:transform .35s var(--ease),visibility 0s}
+.bookbar.away{transform:translateY(100%);visibility:hidden;transition:transform .35s var(--ease),visibility 0s .35s}
+.bookbar a{display:flex;align-items:center;min-height:50px;font-weight:500;text-decoration:none}
+.bookbar :focus-visible{outline-offset:-3px}
+.bookbar .btn:focus-visible{outline-color:var(--ink);outline-offset:-5px}
+
+/* booking chooser */
+.chooser{width:100%;max-width:none;max-height:88vh;margin:auto 0 0;padding:0 0 env(safe-area-inset-bottom,0px);border:0;background:var(--ivory);color:var(--ink);overflow:auto}
+.chooser::backdrop{background:rgba(27,26,24,.66)}
+.chooser[open]{animation:up .35s var(--ease)}
+@keyframes up{from{transform:translateY(28px);opacity:0}}
+.chead{display:flex;justify-content:space-between;align-items:start;gap:16px;padding:22px var(--gut) 14px}
+.chead h2{font-size:32px;line-height:1.1}
+.chead button{flex:none;min-height:44px;padding:0 0 0 12px;background:none;border:0;color:inherit;font:500 16px var(--sans);text-decoration:underline;text-underline-offset:6px;cursor:pointer}
+.chooser li a{display:grid;grid-template-columns:76px 1fr auto;gap:16px;align-items:center;padding:12px var(--gut);border-top:1px solid var(--rule);text-decoration:none;transition:background-color .2s}
+.chooser li a:focus-visible{outline-offset:-3px}
+.chooser img{width:76px;height:92px;object-fit:cover;object-position:50% 25%;display:block}
+.chooser b{display:block;font:400 25px/1.15 var(--serif)}
+.chooser small{display:block;font-size:16px;line-height:1.35;color:var(--walnut);margin-top:3px}
+.chooser i{font-style:normal;font-weight:500;text-decoration:underline;text-underline-offset:6px}
+.chooser .plain a{grid-template-columns:1fr auto;padding-block:20px}
+
+@media (hover:hover){
+  .btn:hover{background:var(--ink);border-color:var(--ink)}
+  .btn.light:hover{background:var(--stone);border-color:var(--stone);color:var(--ink)}
+  .btn.line:hover{background:var(--ivory);color:var(--ink);border-color:var(--ivory)}
+  .tlink:hover{text-underline-offset:4px}
+  .artist:hover .photo img{transform:scale(1.025)}
+  .chooser li a:hover{background:rgba(195,182,163,.35)}
+}
+
+@media (min-width:620px){
+  .acts .btn,.mrow .btn{width:auto}
+  .mrow ul{columns:2;column-gap:40px}
+  .mrow li{break-inside:avoid}
+  .more figure{flex-basis:44%}
+  .chooser{width:560px;margin:auto}
+}
+
+@media (min-width:960px){
+  :root{--pad:132px}
+  html{scroll-padding-top:88px}
+  body{font-size:18px}
+  .bookbar,.menu-btn{display:none}
+  .nav .wrap{min-height:88px}
+  .nav .logo{width:158px}
+  .nav nav{display:flex;gap:32px;margin:0 16px 0 auto}
+  .nav nav a{display:flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;font-size:17px;background:linear-gradient(currentColor,currentColor) 0 calc(50% + 14px)/0 1px no-repeat;transition:background-size .3s var(--ease)}
+  .nav nav a:hover,.nav nav a[aria-current]{background-size:100% 1px}
+  .nav .btn{display:inline-flex;min-height:46px;background:transparent;border-color:currentColor;color:inherit}
+  .nav .btn:hover{background:var(--ivory);color:var(--ink)}
+  .nav.solid .btn{background:var(--walnut);border-color:var(--walnut);color:var(--ivory)}
+  .nav.solid .btn:hover{background:var(--ink)}
+
+  .hero{min-height:max(640px,100vh)}
+  .hero .photo img{object-position:50% 21%}
+  .hero .copy{display:grid;grid-template-columns:1fr minmax(0,470px);column-gap:64px;align-items:end;padding-bottom:64px}
+  .hero h1{grid-row:1/4;font-size:clamp(60px,7.400vw,112px)}
+  .hero .sub{margin:0}
+  .hero .vbtn{top:100px}
+
+  .areas .wrap{display:grid;grid-template-columns:5fr 6fr;gap:88px;align-items:center}
+  .pair{margin:0;grid-template-columns:8fr 5fr}
+  .pair .b{transform:translateY(56px)}
+  .index li{display:grid;grid-template-columns:10.500em 1fr 8.200em;gap:24px;align-items:baseline;padding:14px 0}
+  .index p{margin:0}
+
+  .story{display:grid;grid-template-columns:58fr 42fr}
+  .story>.photo{aspect-ratio:auto;min-height:720px}
+  .story .txt{padding:96px max(40px,calc((100vw - 1280px)/2 + 20px)) 96px 64px;align-self:center}
+  .story>.wrap{grid-column:1/3;width:100%}
+  .story blockquote{padding-block:100px;max-width:21em}
+
+  .head{grid-template-columns:7fr 5fr;gap:56px;align-items:end;margin-bottom:72px}
+  .cast{grid-template-columns:1fr 1fr;gap:112px 56px}
+  .artist .photo{margin:0}
+  .artist .txt{padding-top:30px}
+  .lead-artist{grid-column:1/3;display:grid;grid-template-columns:7fr 6fr;align-items:center}
+  .lead-artist .photo{aspect-ratio:5/6}
+  .lead-artist .txt{padding:0 0 0 64px}
+  .lead-artist h3{font-size:clamp(72px,8vw,112px);line-height:.9;letter-spacing:-.03em}
+
+  .mrow{display:grid;grid-template-columns:4fr 6fr 210px;gap:48px;padding:36px 0 44px;align-items:start}
+  .mrow ul{margin:0}
+  .mrow li{padding:0 0 12px;border:0}
+  .mrow .btn{width:100%;padding-inline:14px}
+
+  .lead-review{margin-top:64px;display:grid;grid-template-columns:200px 1fr;column-gap:40px}
+  .lead-review .stars{margin-top:20px}
+  .lead-review blockquote{margin:0}
+  .lead-review figcaption{grid-column:2;margin-top:28px}
+  .more{margin:80px 0 0;padding:0;gap:48px;overflow:visible}
+  .more figure{flex:1 1 0;padding-bottom:0}
+
+  .academy .wrap{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:auto 1fr;column-gap:32px}
+  .academy .title{grid-column:1/13;grid-row:1;display:grid;grid-template-columns:subgrid}
+  .academy h2{grid-column:1/13;position:relative;z-index:1}
+  .academy h2 em{display:block;padding-left:1.100em}
+  .academy .body{grid-column:1/7;margin-top:64px}
+  .academy .by{grid-column:1/7}
+  .academy .photo{grid-column:8/13;grid-row:1/3;margin:clamp(200px,24vw,370px) 0 0;aspect-ratio:auto;min-height:620px}
+  .offer{grid-column:1/7;grid-row:2;margin-top:56px;align-self:end}
+  .offer li{padding:20px 0 24px}
+  .offer li:last-child{padding-bottom:0}
+  .academy .quote{grid-column:1/8;margin-top:88px}
+  .apply{grid-column:9/13;margin-top:88px;align-self:center}
+  .frame{padding-block:60px 62px}
+
+  .visit .wrap{display:grid;grid-template-columns:7fr 5fr;column-gap:56px;align-items:end}
+  .visit .reach{margin:0}
+  .steps{grid-column:1/3;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:88px}
+  footer .logo{width:320px}
+  footer .wrap{padding-bottom:36px}
+}
+
+/* motion: only with JavaScript, only when the visitor hasn't asked for less */
+@media (prefers-reduced-motion:no-preference){
+  .js .hero .photo img{animation:settle 2.400s var(--ease) both}
+  @keyframes settle{from{transform:scale(1.05)}}
+  .js .rv{transition:opacity .9s var(--ease),translate .9s var(--ease)}
+  .js .rv.wait{opacity:0;translate:0 26px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* owner edit mode */
+.cms-editing .bookbar{display:none}
+.cms-editing .dark .cms-edit,.cms-editing .hero .cms-edit{outline-color:rgba(245,240,230,.6)}
+.cms-editing .hero .photo::after{top:96px;bottom:auto;z-index:3}
+.cms-editing .hero .copy{padding-bottom:150px}
+.cms-editing .hero .photo.cms-photo{position:absolute}
+@media (max-width:959px){html .cms-pill{bottom:calc(84px + env(safe-area-inset-bottom,0px))}}
+</style>
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#top">Skip to content</a>
+<header class="nav" id="nav"><div class="wrap">
+  <a class="home" href="#top" aria-label="Morph Beauty Co. home"><span class="logo"></span></a>
+  <nav aria-label="Main" id="mainnav"><a href="#studio">The Studio</a><a href="#artists">Our Artists</a><a href="#menu">Menu</a><a href="#academy">Academy</a><a href="#visit">Visit</a></nav>
+  <a class="btn js-book" href="#artists">Book now</a>
+  <button class="menu-btn" type="button" id="menubtn" aria-expanded="false" aria-controls="mainnav">Menu</button>
+</div></header>
+
+<main id="top">
+  <!-- HERO VIDEO: put the clip in the video folder, then write its name between the quotes below,
+       for example data-video="video/hero.mp4". Leave it empty to show the photo. -->
+  <section class="hero" id="hero" data-video="">
+    <div class="photo"><img data-k="hero.photo2" data-t="img" src="../morphbeautyco/img/team-laughing.jpg" srcset="img/team-laughing-480.webp 480w, img/team-laughing-800.webp 800w, img/team-laughing-full.webp 1088w" sizes="max(100vw, 68vh)" width="1088" height="1600" alt="Chelsea, Paige and Karlee laughing together in the studio" fetchpriority="high" decoding="async"></div>
+    <div class="wrap copy">
+      <h1 data-k="hero.title">Transformation begins here.</h1>
+      <p class="sub" data-k="hero.sub">A luxury beauty studio and training academy in Red Deer, Alberta, home to a collective of independent beauty professionals.</p>
+      <div class="ctas"><a class="btn light js-book" href="#artists">Book with an artist</a><a class="btn line" href="#academy">Morph Beauty Academy</a></div>
+      <a class="proof" href="#reviews"><span class="stars" aria-hidden="true"></span>Read our Google reviews</a>
+    </div>
+  </section>
+
+  <section class="areas">
+    <div class="wrap">
+      <div class="pair">
+        <div class="photo a rv"><img data-k="hero.photo1" data-t="img" src="../morphbeautyco/img/chelsea-sign.jpg" srcset="img/chelsea-sign-480.webp 480w, img/chelsea-sign-800.webp 800w, img/chelsea-sign-full.webp 1082w" sizes="(max-width:900px) 58vw, 380px" width="1082" height="1600" alt="Chelsea beside the Morph Beauty Company sign" loading="lazy" decoding="async" style="object-position:center 30%"></div>
+        <div class="photo b rv"><img data-k="hero.photo3" data-t="img" src="../morphbeautyco/img/chelsea-studio.jpg" srcset="img/chelsea-studio-480.webp 480w, img/chelsea-studio-800.webp 800w, img/chelsea-studio-full.webp 1088w" sizes="(max-width:900px) 38vw, 240px" width="1088" height="1600" alt="Chelsea in the studio with her certifications on the wall" loading="lazy" decoding="async" style="object-position:center 30%"></div>
+      </div>
+      <div class="intro">
+        <h2 data-k="areas.title">One studio, a collective of artists, and an academy.</h2>
+        <p class="lead" data-k="areas.text">Morph Beauty Co. is the home. Each artist runs their own business within it, and Morph Beauty Academy trains the next generation.</p>
+        <ul class="index">
+          <li><h3 data-k="areas.1.title">The Studio</h3><p data-k="areas.1.text">Our space, our vision and the experience every client can expect.</p><a class="tlink" href="#studio">Our story</a></li>
+          <li><h3 data-k="areas.2.title">Our Artists</h3><p data-k="areas.2.text">Independent beauty professionals, each with their own services and booking.</p><a class="tlink" href="#artists">Meet our artists</a></li>
+          <li><h3 data-k="areas.3.title">The Academy</h3><p data-k="areas.3.text">Professional beauty training taught by Chelsea Rae Styles.</p><a class="tlink" href="#academy">Explore training</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="story dark" id="studio">
+    <div class="photo rv"><img data-k="story.photo" data-t="img" src="../morphbeautyco/img/team.jpg" srcset="img/team-480.webp 480w, img/team-800.webp 800w, img/team-full.webp 1206w" sizes="(max-width:900px) 100vw, 58vw" width="1206" height="785" alt="Chelsea, Paige and Karlee in the Morph Beauty Co. studio" loading="lazy" decoding="async" style="object-position:center 30%"></div>
+    <div class="txt">
+      <p class="est" data-k="story.label">The Studio · Est. 2022</p>
+      <h2 data-k="story.title" data-t="rich">A space where beauty, confidence and <em>transformation</em> come together.</h2>
+      <div class="body" data-k="story.text" data-t="paras"><p>Morph Beauty Co. was founded in 2022 with a vision to create a space where beauty, confidence and transformation come together.</p>
+            <p>What began as a passion for the beauty industry has grown into a luxury beauty studio and training academy in Red Deer, Alberta.</p>
+            <p>Our studio is home to a collective of independent beauty professionals who are passionate about providing exceptional services, quality products and a personalized client experience.</p></div>
+    </div>
+    <div class="wrap"><blockquote class="rv" data-k="story.quote">We believe beauty is more than appearance. It's about creating an experience where every client feels welcomed, cared for and confident.</blockquote></div>
+  </section>
+
+  <section class="artists" id="artists">
+    <div class="wrap">
+      <div class="head"><h2 data-k="artists.title">Book with your artist.</h2><p class="lead" data-k="artists.text">Each artist at Morph Beauty Co. runs their own business and manages their own schedule. Choose your artist below to see their services and book directly with them.</p></div>
+      <div class="cast">
+      <article class="artist lead-artist rv" data-hide="artist1.hidden" data-label="Chelsea&#39;s profile">
+        <div class="photo"><img data-k="artist1.photo" data-t="img" src="../morphbeautyco/img/chelsea.jpg" srcset="img/chelsea-480.webp 480w, img/chelsea-800.webp 800w, img/chelsea-full.webp 1096w" sizes="(max-width:900px) 100vw, 600px" width="1086" height="1600" alt="Chelsea Rae" loading="lazy" decoding="async" style="object-position:center 25%"></div>
+        <div class="txt">
+          <p class="biz" data-k="artist1.business">Chelsea Rae Styles</p>
+          <h3 data-k="artist1.name">Chelsea Rae</h3>
+          <p class="role" data-k="artist1.role">Founder, beauty artist and educator</p>
+          <div class="bio" data-k="artist1.bio" data-t="paras"><p>I'm Chelsea, the founder of Morph Beauty Co. and Morph Beauty Academy. As an experienced beauty artist and educator, I'm passionate about helping women feel confident through personalized beauty treatments that enhance their natural features.</p>
+            <p>I specialize in lash artistry, spray tanning, teeth whitening and advanced skincare treatments, with a focus on quality, continued education and creating an exceptional client experience.</p></div>
+          <ul class="svc" data-k="artist1.services" data-t="list"><li>Lash extensions</li><li>Lash lifts and tints</li><li>Brow tints</li><li>Clinical facials</li><li>Dermaplaning</li><li>Spray tanning</li><li>Professional teeth whitening</li></ul>
+          <div class="acts"><a class="btn" data-k="artist1.book" data-t="link" href="https://app.zoroliq.com/book/morph-beauty-co-baa47a5cacdc" target="_blank" rel="noopener">Book with Chelsea</a><a class="tlink" data-k="artist1.social" data-t="link" href="https://www.instagram.com/chelsearaestyles/" target="_blank" rel="noopener">@chelsearaestyles</a></div>
+        </div>
+      </article>
+      <article class="artist  rv" data-hide="artist2.hidden" data-label="Paige&#39;s profile">
+        <div class="photo"><img data-k="artist2.photo" data-t="img" src="../morphbeautyco/img/paige.jpg" srcset="img/paige-480.webp 480w, img/paige-800.webp 800w, img/paige-full.webp 1086w" sizes="(max-width:900px) 100vw, 570px" width="1086" height="1600" alt="Paige Tiegs" loading="lazy" decoding="async" style="object-position:center 30%"></div>
+        <div class="txt">
+          <p class="biz" data-k="artist2.business">Volume One Beauty</p>
+          <h3 data-k="artist2.name">Paige Tiegs</h3>
+          <p class="role" data-k="artist2.role">Lash, brow and tan artist</p>
+          <div class="bio" data-k="artist2.bio" data-t="paras"><p>Custom lash extensions and lifts, brow mapping, waxing, tinting and lamination, and sun-kissed spray tans.</p></div>
+          <ul class="svc" data-k="artist2.services" data-t="list"><li>Custom lash extensions</li><li>Lash lifts</li><li>Brow mapping</li><li>Brow waxing and tinting</li><li>Brow lamination</li><li>Spray tans</li></ul>
+          <div class="acts"><a class="btn" data-k="artist2.book" data-t="link" href="https://www.volumeonebeauty.com/" target="_blank" rel="noopener">Book with Paige</a></div>
+        </div>
+      </article>
+      <article class="artist  rv" data-hide="artist3.hidden" data-label="Karlee&#39;s profile">
+        <div class="photo"><img data-k="artist3.photo" data-t="img" src="../morphbeautyco/img/karlee.jpg" srcset="img/karlee-480.webp 480w, img/karlee-800.webp 800w, img/karlee-full.webp 1080w" sizes="(max-width:900px) 100vw, 570px" width="1086" height="1600" alt="Karlee of KS Beauty Bar" loading="lazy" decoding="async" style="object-position:center 22%"></div>
+        <div class="txt">
+          <p class="biz" data-k="artist3.business">KS Beauty Bar</p>
+          <h3 data-k="artist3.name">Karlee</h3>
+          <p class="role" data-k="artist3.role">Nail, brow and waxing artist</p>
+          <div class="bio" data-k="artist3.bio" data-t="paras"><p>Karlee is the owner of KS Beauty Bar, an independent beauty business operating within Morph Beauty Co., offering nails, brows, waxing and spray tans.</p></div>
+          <ul class="svc" data-k="artist3.services" data-t="list"><li>Nails</li><li>Brows</li><li>Waxing</li><li>Spray tans</li></ul>
+          <div class="acts"><a class="btn" data-k="artist3.book" data-t="link" href="https://app.zoroliq.com/book/ks-beauty-bar-71e2ab72d513" target="_blank" rel="noopener">Book with Karlee</a></div>
+        </div>
+      </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu dark" id="menu">
+    <div class="wrap">
+      <div class="head"><h2>Menu</h2><p class="lead" data-k="menu.text">Every service offered at Morph Beauty Co. Each artist sets their own prices and schedule, so tap through to see their current prices and open times.</p></div>
+      <div class="rows">
+        <div class="mrow rv" data-hide="menu1.hidden" data-label="Chelsea&#39;s menu">
+          <div><h3 data-k="menu1.title">Lashes, skin and tanning</h3><p class="who" data-k="menu1.label">Chelsea Rae Styles</p></div>
+          <ul data-k="menu1.items" data-t="list"><li>Lash extensions (natural, volume and mega volume)</li><li>Lash lifts, lash tints and brow tints</li><li>Clinical facials and dermaplaning</li><li>Spray tanning</li><li>Professional teeth whitening</li><li>Business and lash artist coaching</li></ul>
+          <a class="btn line" data-k="menu1.link" data-t="link" href="https://app.zoroliq.com/book/morph-beauty-co-baa47a5cacdc" target="_blank" rel="noopener">See prices and book</a>
+        </div>
+        <div class="mrow rv" data-hide="menu2.hidden" data-label="Paige&#39;s menu">
+          <div><h3 data-k="menu2.title">Lashes, brows and tanning</h3><p class="who" data-k="menu2.label">Volume One Beauty · Paige</p></div>
+          <ul data-k="menu2.items" data-t="list"><li>Custom lash extensions and lifts</li><li>Brow mapping, waxing, tinting and lamination</li><li>Spray tans</li></ul>
+          <a class="btn line" data-k="menu2.link" data-t="link" href="https://www.volumeonebeauty.com/" target="_blank" rel="noopener">See prices and book</a>
+        </div>
+        <div class="mrow rv" data-hide="menu3.hidden" data-label="Karlee&#39;s menu">
+          <div><h3 data-k="menu3.title">Nails, brows and waxing</h3><p class="who" data-k="menu3.label">KS Beauty Bar · Karlee</p></div>
+          <ul data-k="menu3.items" data-t="list"><li>Nails</li><li>Brows</li><li>Waxing</li><li>Spray tans</li></ul>
+          <a class="btn line" data-k="menu3.link" data-t="link" href="https://app.zoroliq.com/book/ks-beauty-bar-71e2ab72d513" target="_blank" rel="noopener">See prices and book</a>
+        </div>
+        <div class="mrow rv" data-hide="menu4.hidden" data-label="Academy menu">
+          <div><h3 data-k="menu4.title">Training</h3><p class="who" data-k="menu4.label">Morph Beauty Academy</p></div>
+          <ul data-k="menu4.items" data-t="list"><li>Spray tan certification</li><li>Advanced volume lash training</li><li>1:1 coaching</li><li>Online courses (coming soon)</li></ul>
+          <a class="btn line" href="#academy">Learn about training</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews" id="reviews">
+    <div class="wrap">
+      <div class="top"><h2>From our clients</h2><a class="tlink" data-k="reviews.link" data-t="link" href="https://www.google.com/maps/search/?api=1&amp;query=Morph+Beauty+Co.+7819+50+Ave+Unit+203+Red+Deer+AB" target="_blank" rel="noopener">Read all our reviews on Google</a></div>
+      <figure class="lead-review rv" data-hide="review1.hidden" data-label="Review 1"><div class="stars" role="img" aria-label="5 out of 5 stars"></div><blockquote data-k="review1.text">Chelsea is truly amazing. She is the most knowledgeable lash tech I have ever had the pleasure of meeting. She knew exactly what I needed to get the lashes I want while prioritizing lash health. Seeing how she maps it all out is also super cool! … I cannot recommend Chelsea and Morph Beauty Co more.</blockquote><figcaption data-k="review1.by">Piper F. · Eyelash extensions · Google review</figcaption></figure>
+      <div class="more" tabindex="0" role="region" aria-label="More client reviews">
+        <figure data-hide="review2.hidden" data-label="Review 2"><div class="stars" role="img" aria-label="5 out of 5 stars"></div><blockquote data-k="review2.text">Chelsea is truly amazing! I've been getting lash lifts for over 7 years and have tried many different places and she stands out as the best by far. Her attention to detail is unmatched and her skill really shows in the results!</blockquote><figcaption data-k="review2.by">Chrissy M. · Lash lift · Google review</figcaption></figure>
+        <figure data-hide="review3.hidden" data-label="Review 3"><div class="stars" role="img" aria-label="5 out of 5 stars"></div><blockquote data-k="review3.text">I recently had my teeth whitened by Chelsea, and the experience was truly outstanding. From start to finish, everything felt personalized and thoughtfully tailored to my needs. … My teeth have never looked better; they're the whitest they've ever been!</blockquote><figcaption data-k="review3.by">Alyse S. · Teeth whitening · Google review</figcaption></figure>
+        <figure data-hide="review4.hidden" data-label="Review 4"><div class="stars" role="img" aria-label="5 out of 5 stars"></div><blockquote data-k="review4.text">Chelsea is amazing! She makes the process so smooth and quick and helps you feel so confident! My spray tan set perfectly and it didn't get blotchy or dry. Highly recommend!</blockquote><figcaption data-k="review4.by">Realle R. · Spray tan · Google review</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="academy dark" id="academy">
+    <div class="wrap">
+      <div class="title"><h2 data-k="academy.title" data-t="rich">Morph Beauty <em>Academy</em></h2><div class="body" data-k="academy.text" data-t="paras"><p>Through Morph Beauty Academy, we're passionate about equipping the next generation of beauty professionals with the knowledge, skills and confidence to build successful careers in the industry.</p>
+            <p>Professional beauty training, taught by Chelsea Rae Styles.</p></div>
+        <p class="by"><b data-k="academy.educator">Chelsea Rae</b><span data-k="academy.educatorRole">Founder and lead educator</span></p></div>
+      <div class="photo rv"><img data-k="academy.photo" data-t="img" src="../morphbeautyco/img/chelsea-sign-smile.jpg" srcset="img/chelsea-sign-smile-480.webp 480w, img/chelsea-sign-smile-800.webp 800w, img/chelsea-sign-smile-full.webp 1084w" sizes="(max-width:900px) 100vw, 480px" width="1084" height="1600" alt="Chelsea smiling in the studio" loading="lazy" decoding="async" style="object-position:center 25%"></div>
+      <ul class="offer rv">
+        <li><h3 data-k="academy.offer1.title">Certification courses</h3><p data-k="academy.offer1.text">Professional training to start or grow your career.</p></li>
+        <li><h3 data-k="academy.offer2.title">Hands-on training</h3><p data-k="academy.offer2.text">Learn in the studio, with guidance every step of the way.</p></li>
+        <li><h3><span data-k="academy.offer3.title">Online courses</span> <span class="soon" data-k="academy.offer3.badge">Coming soon</span></h3><p data-k="academy.offer3.text">Study at your own pace and earn your certificate online.</p></li>
+      </ul>
+      <figure class="quote" data-hide="academy.reviewHidden" data-label="Academy review"><div class="stars" role="img" aria-label="5 out of 5 stars"></div><blockquote data-k="academy.review">I just completed my spray tan course with Chelsea and left feeling confident in my technique and understanding of the products. She made the whole experience comfortable and informative, and I left with everything I needed to start right away. I'm so grateful for the hands on training and I highly recommend her.</blockquote><figcaption data-k="academy.reviewBy">Shianne H. · Spray tan course · Google review</figcaption></figure>
+      <div class="apply"><div class="frame"><a class="btn light" data-k="academy.cta" data-t="link" href="https://app.zoroliq.com/book/morph-beauty-co-baa47a5cacdc" target="_blank" rel="noopener">Book a free discovery call</a><a class="tlink" data-k="academy.cta2" data-t="link" href="https://www.instagram.com/chelsearaestyles/" target="_blank" rel="noopener">Ask about upcoming training</a><span class="cap" aria-hidden="true">Academy</span></div></div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="wrap">
+      <div class="where">
+        <h2 data-k="visit.title">Find us upstairs.</h2>
+        <p class="addr"><span data-k="visit.street">7819 50 Ave, Unit 203</span><br><span data-k="visit.city">Red Deer, AB T4P 1M8</span></p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=7819+50+Ave+Unit+203+Red+Deer+AB" target="_blank" rel="noopener">Open in Google Maps</a>
+      </div>
+      <div class="reach">
+        <div class="contact"><a class="" data-k="visit.phone" data-t="link" href="tel:+14038722412">(403) 872-2412</a><a class="" data-k="visit.email" data-t="link" href="mailto:morphbeauty@outlook.com">morphbeauty@outlook.com</a></div>
+        <h3>Hours</h3><p data-k="visit.hours">Our artists manage their own schedules, so availability varies by artist. Book with your artist to see their open times.</p>
+      </div>
+      <ol class="steps"><li><div><b data-k="visit.step1.title">Park for free</b><span data-k="visit.step1.text">Use the free, maintained parking lot.</span></div></li><li><div><b data-k="visit.step2.title">Find door 4</b><span data-k="visit.step2.text">Look for door 4, marked 203, beside Select Energy.</span></div></li><li><div><b data-k="visit.step3.title">Head upstairs</b><span data-k="visit.step3.text">Walk up the stairs and turn right into the studio.</span></div></li></ol>
+    </div>
+  </section>
+</main>
+
+<footer class="dark"><div class="wrap">
+  <div class="row"><span class="logo" role="img" aria-label="Morph Beauty Company"></span><span class="tag" data-k="footer.tagline">Transformation begins here.</span></div>
+  <nav aria-label="Footer"><a href="#studio">The Studio</a><a href="#artists">Our Artists</a><a href="#menu">Menu</a><a href="#academy">Academy</a><a href="#visit">Visit</a><a class="" data-k="footer.instagram" data-t="link" href="https://www.instagram.com/chelsearaestyles/" target="_blank" rel="noopener">Instagram</a></nav>
+  <div class="row fine"><span>© <span id="yr">2027</span> Morph Beauty Co. · 7819 50 Ave, Unit 203, Red Deer, Alberta</span><span><a href="admin/">Owner login</a> · Website by Zoroliq</span></div>
+</div></footer>
+
+<div class="bookbar" id="bookbar"><a href="#menu">Services</a><a href="#academy">Academy</a><a class="btn light js-book" href="#artists">Book now</a></div>
+
+<dialog class="chooser" id="chooser" aria-labelledby="chtitle">
+  <div class="chead"><h2 id="chtitle">Who would you like to see?</h2><button type="button" id="chclose">Close</button></div>
+  <ul id="chlist"></ul>
+</dialog>
+
+<script>
+(function(){
+  var d=document,root=d.documentElement,$=function(i){return d.getElementById(i)};
+  var editing=/[?&]edit\b/.test(location.search)||location.hash==='#edit';
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hero=$('hero'),nav=$('nav'),menu=$('mainnav'),mb=$('menubtn'),box=$('chooser');
+  $('yr').textContent=new Date().getFullYear();
+
+  /* A photo the owner uploads replaces src, so drop the built-in sizes or the old photo would keep showing. */
+  new MutationObserver(function(list){list.forEach(function(m){m.target.removeAttribute('srcset');m.target.removeAttribute('sizes')})})
+    .observe(d.body,{subtree:true,attributes:true,attributeFilter:['src']});
+
+  /* header */
+  function solid(){nav.classList.toggle('solid',menu.classList.contains('open')||scrollY>hero.offsetHeight-90)}
+  addEventListener('scroll',solid,{passive:true});solid();
+  function toggle(open){menu.classList.toggle('open',open);mb.setAttribute('aria-expanded',open);mb.textContent=open?'Close':'Menu';root.style.overflow=open?'hidden':'';solid()}
+  mb.addEventListener('click',function(){toggle(!menu.classList.contains('open'))});
+  menu.addEventListener('click',function(e){if(e.target.closest('a'))toggle(false)});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&menu.classList.contains('open')){toggle(false);mb.focus()}});
+  matchMedia('(min-width:960px)').addEventListener('change',function(){toggle(false)});
+
+  /* booking bar steps in once the hero's own Book button has scrolled away */
+  var bar=$('bookbar');
+  new IntersectionObserver(function(e){bar.classList.toggle('away',e[0].isIntersecting)}).observe(hero.querySelector('.ctas'));
+
+  /* booking chooser: built from the artist cards, so the owner's edits and hidden artists carry over */
+  function text(p,s){var n=p.querySelector(s);return n?n.textContent.trim():''}
+  function add(p,t,s){var n=d.createElement(t);n.textContent=s;p.appendChild(n);return n}
+  function row(a,cls){var li=d.createElement('li'),l=d.createElement('a');l.href=a.href;l.target='_blank';l.rel='noopener';if(cls)li.className=cls;li.appendChild(l);$('chlist').appendChild(li);return l}
+  function fill(){
+    $('chlist').textContent='';
+    d.querySelectorAll('.artist').forEach(function(a){
+      if(a.hidden)return;
+      var l=row(a.querySelector('.acts .btn')),i=d.createElement('img'),p=a.querySelector('.photo img'),t=d.createElement('span');
+      i.src=p.hasAttribute('srcset')?p.getAttribute('srcset').split(' ')[0]:p.src;i.alt='';l.appendChild(i);
+      add(t,'b',text(a,'h3'));add(t,'small',text(a,'.role'));l.appendChild(t);add(l,'i','Book');
+    });
+    var c=d.querySelector('.apply .btn'),l=row(c,'plain'),t=d.createElement('span');
+    add(t,'b','Training');add(t,'small',c.textContent.trim());l.appendChild(t);add(l,'i','Book');
+  }
+  if(!editing&&box.showModal){
+    d.querySelectorAll('.js-book').forEach(function(b){b.setAttribute('aria-haspopup','dialog');b.addEventListener('click',function(e){e.preventDefault();fill();box.showModal()})});
+    $('chclose').addEventListener('click',function(){box.close()});
+    box.addEventListener('click',function(e){if(e.target===box)box.close()});
+  }
+
+  /* hero video */
+  var file=hero.getAttribute('data-video'),net=navigator.connection;
+  if(file&&!editing&&!(net&&net.saveData)){
+    var v=d.createElement('video'),b=d.createElement('button'),img=hero.querySelector('img'),stopped=still;
+    v.muted=v.loop=v.playsInline=true;v.setAttribute('muted','');v.setAttribute('playsinline','');v.setAttribute('aria-hidden','true');v.tabIndex=-1;
+    v.preload='none';if(!still)v.autoplay=true;
+    b.type='button';b.className='vbtn';
+    var label=function(){b.textContent=stopped?'Play video':'Pause video'};
+    var go=function(){var p=v.play();if(p)p.catch(function(){stopped=true;label()})};
+    v.addEventListener('playing',function(){v.classList.add('on')});
+    v.addEventListener('error',function(){v.remove();b.remove()});
+    b.addEventListener('click',function(){stopped=!stopped;stopped?v.pause():go();label()});
+    var start=function(){v.poster=img.currentSrc||img.src;v.src=file;img.after(v);hero.appendChild(b);label();
+      new IntersectionObserver(function(e){if(stopped)return;e[0].isIntersecting?go():v.pause()}).observe(hero)};
+    d.readyState==='complete'?start():addEventListener('load',start);
+  }
+
+  /* scroll reveals: only things still below the screen are hidden first */
+  if(!still&&!editing&&'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    d.querySelectorAll('.rv').forEach(function(n){if(n.getBoundingClientRect().top>innerHeight){n.classList.add('wait');io.observe(n)}});
+  }
+  /* current section in the menu */
+  var links={};menu.querySelectorAll('a').forEach(function(a){links[a.hash.slice(1)]=a});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){var a=links[e.target.id];if(a)e.isIntersecting?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})},{rootMargin:'-45% 0px -54% 0px'});
+  Object.keys(links).forEach(function(i){so.observe($(i))});
+})();
+</script>
+<script src="../morphbeautyco/cms.js" defer></script>
+</body>
+</html>
